@@ -54,6 +54,19 @@ The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT",
 14 [[RFC2119]] [[RFC8174]] when, and only when, they appear in all
 capitals, as shown here.
 
+This document uses the following terms:
+
+- ENCR transform: a Transform Substructure of Transform Type 1
+  (Encryption Algorithm, ENCR), defined in [[RFC7296]], consisting of
+  an ENCR Transform ID and, where applicable, the Key Length
+  attribute. PSP uses the same ENCR Transform IDs as ESP.
+
+- PSP Crypto Suite ID: an identifier of a PSP cryptographic suite
+  (cipher, mode and key size). It is the 4-bit Version field of the
+  PSP header, described in Section 5.1.2 ("PSP Header Version 0") of
+  [[PSP]], and is carried in every PSP packet. The mapping between
+  an ENCR transform and a PSP Crypto Suite ID is local to the
+  implementation or the PSP NIC.
 
 * PSP
 
@@ -129,15 +142,21 @@ The following modifications are made.
 
 - The SA payload MUST contain one or more Proposal substructures with
   the Protocol ID field set to a new Security Protocol Identifier PSP
-  (<TBA by IANA>). Note that SPI Size for PSP is the same as for ESP
+  (<TBA2 by IANA>). Note that SPI Size for PSP is the same as for ESP
   (4 octets). Proposals with other Security Protocol Identifiers MUST
   NOT be present.
 
 - These Proposal substructures MUST only contain one or more
-  Transform substructures with new Transform Type "PSP Parameters
-  (PSP)" (<TBA by IANA>). See [[IANA Considerations]] for Possible
-  Transform IDs for this Transform Type. Transform substructures with
-  other Transform Types MUST NOT be present.
+  Transform substructures with Transform Type 1 (Encryption Algorithm,
+  ENCR), using the same ENCR Transform IDs as ESP, and with the Key
+  Length attribute where applicable. Transform substructures with
+  other Transform Types MUST NOT be present. See
+  [[PSP Crypto Suite Mapping]] for how an ENCR transform is tied to
+  a PSP cryptographic suite.
+
+- Both the request and the response MUST contain exactly one
+  PSP_CRYPTO_SUITE_MAP notification, described in
+  [[PSP Crypto Suite Mapping]].
 
 - The CREATE_CHILD_SA messages MUST NOT contain the Key Exchange (KE)
   and the Nonce (Ni and Nr) payloads. Instead, both request and
@@ -149,7 +168,7 @@ The following modifications are made.
 - The KD payloads MUST contain exactly one or more Group Key Bag
   substructure, defined in Section 4.5.2 of [[RFC9838]]. The Protocol
   field of this substructures MUST be set to Security Protocol
-  Identifier PSP (<TBA by IANA>), the SPI MUST match that in one of
+  Identifier PSP (<TBA2 by IANA>), the SPI MUST match that in one of
   the Proposal substructures in the SA payload.
 
 - Each Key Bag MUST contain exactly one SA_KEY attribute, defined in
@@ -165,7 +184,7 @@ The following modifications are made.
   #+end_src
 
 - The size of the provided keying material MUST be sufficient to get
-  keys for any of the proposed PSP parameters.
+  keys for any of the proposed ENCR transforms.
 
 The modified CREATE_CHILD_SA exchange is shown below.
 
@@ -174,9 +193,10 @@ The modified CREATE_CHILD_SA exchange is shown below.
 Initiator                         Responder
 ------------------------------------------------------------------
 HDR, SK {[N(REKEY_SA),]
-     SA, KD, TSi, TSr}   --->
+     SA, KD, N(PSP_CRYPTO_SUITE_MAP), TSi, TSr}   --->
 
-                          <---    HDR, SK {SA, KD, TSi, TSr}
+                          <---    HDR, SK {SA, KD,
+                                  N(PSP_CRYPTO_SUITE_MAP), TSi, TSr}
 #+end_src
 
 The USE_TRANSPORT_MODE notification can be used in case of PSP to
@@ -187,6 +207,92 @@ The REKEY_SA notification can be present and plays the same role as
 with ESP SA - indicates the SA to be replaced with a newly created
 SA.
 
+
+** PSP Crypto Suite Mapping
+
+A PSP SA is unidirectional. The receiver of the SA determines which
+cryptographic suite was used for a packet only from the packet itself,
+namely from the Version field of the PSP header, which is the PSP
+Crypto Suite ID, a 4-bit value defined in [[PSP]]. IKEv2 negotiates
+the algorithm, mode and key size as an ENCR transform (an ENCR
+Transform ID and, where applicable, a Key Length attribute), but which
+PSP Crypto Suite ID corresponds to that transform is specific to the
+implementation and the NIC. Therefore, for the negotiated ENCR
+transform, the receiver of the SA tells the sender which PSP Crypto
+Suite ID it MUST put in the header of every packet it sends on that
+SA. Since the ENCR transform already identifies the algorithm, mode
+and key size, only the short PSP Crypto Suite ID needs to be
+on the wire.
+
+The PSP Crypto Suite Mapping is the association of each ENCR
+transform that an implementation supports with a PSP Crypto Suite ID.
+An implementation obtains its mapping either by querying the PSP NIC
+for the suites it supports, or by being programmed with it (for example by
+an operator or a controller). Only ENCR transforms that the NIC can
+actually perform are offered. The mapping is needed because the PSP
+header carries only a 4-bit number, which identifies the suite on the
+wire but does not tell which IKEv2 ENCR transform it stands for.
+
+The mapping is carried in the PSP_CRYPTO_SUITE_MAP notification (Type
+<TBA1 by IANA>), which has the Protocol ID and the SPI Size fields set
+to zero and no SPI. The Notification Data is a sequence of 4-octet
+entries, each pairing an ENCR Transform ID with a PSP Crypto Suite ID:
+
+#+begin_src
+                     1                   2                   3
+ 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1
++-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+| Next Payload  |C|  RESERVED   |         Payload Length        |
++-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+|  Protocol ID  |   SPI Size    |      Notify Message Type      |
++-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+|      ENCR Transform ID 1      |      PSP Crypto Suite ID 1    |
++-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+|      ENCR Transform ID 2      |      PSP Crypto Suite ID 2    |
++-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+~                              ...                              ~
++-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+#+end_src
+
+The PSP Crypto Suite ID (the PSP Version value) is in the low-order 4
+bits of its 2-octet field. The remaining bits MUST be set to zero and
+MUST be ignored on receipt.
+
+The initiator MUST include one entry for every ENCR transform in the
+SA payload of its request, in the order in which these transforms
+appear in the SA payload (proposals in order, and transforms in order
+within each proposal). The ENCR Transform ID of each entry MUST be
+same as the PSP Transform ID of the corresponding ENCR transform. Since
+the same ENCR Transform ID can appear with different Key Length
+attributes, the entries are matched with the ENCR transforms by their
+position, and the ENCR Transform ID serves as a consistency check.
+The responder MUST also include its own mapping in the response: the
+notification contains exactly one entry, for the ENCR transform it
+selected, with the PSP Crypto Suite ID that the responder, as the
+receiver of its PSP SA, expects.
+
+Each peer MUST use the PSP Crypto Suite ID received from the other
+peer for the selected ENCR transform in the Version field of every
+PSP packet it sends on the PSP SA that the other peer receives. That
+is, the initiator uses the PSP Crypto Suite ID from the responder's
+entry, and the responder uses the one from the initiator's entry for
+the selected transform. The mapping applies for the lifetime of the
+PSP SA.
+
+If the number of entries in the request differs from the number of
+ENCR transforms, or an ENCR Transform ID in an entry differs from that
+of the corresponding transform, the responder MUST reject the request
+with an INVALID_SYNTAX notification. If the notification is missing
+from the request or the response, the exchange MUST be treated as
+failed. A PSP Crypto Suite ID that the receiver of the notification
+does not support or does not recognize makes the corresponding ENCR
+transform unusable.
+
+Editor's note: the PSP Crypto Suite ID could alternatively be carried
+as a new Transform Attribute of the ENCR transform. This was not
+chosen because the responder's selected proposal has to match the
+initiator's offer including attributes, which prevents the responder
+from returning its own, possibly different, ID. 
 
 * Security Considerations
 
@@ -199,47 +305,29 @@ This document requests IANA to make the following changes in the
 "Internet Key Exchange Version 2 (IKEv2) Parameters" registry group
 [[IKEV2-IANA]].
 
-1. Create new registry "Transform Type <TBA> - PSP Parameters
-   Transform IDs". The registration policy for this registry is
-   Expert Review Policy [[RFC8126]]. The initial values of the new
-   registry are:
+Add a new Security Protocol Identifier in the "IKEv2 Security
+Protocol Identifiers" registry.
 
-   #+begin_src
-   Value                   PSP Parameters
-   ------------------------------------------
-   0                       Reserved
-   1                       PSP Header Version 0, AES-GCM-128
-   2                       PSP Header Version 0, AES-GCM-256
-   3                       PSP Header Version 0, AES-GMAC-128
-   4                       PSP Header Version 0, AES-GMAC-256
-   Unassigned             5-1023
-   Private Use         1024-65535
-   #+end_src
+#+begin_src
+Protocol ID       Protocol
+--------------------------
+<TBA2>            PSP
+#+end_src
 
-2. Add new Transform Type "PSP Parameters (PSP)" in the "Transform
-   Type Values" registry.
+Add a new Notify Message Status Type in the "IKEv2 Notify Message
+Status Types" registry.
 
-   #+begin_src
-   Type    Description                         Used In
-   ---------------------------------------------------
-   <TBA>   PSP Parameters (PSP)                (PSP)
-   #+end_src
-
-3. Add new Security Protocol Identifier in the "IKEv2 Security
-   Protocol Identifiers" registry.
-
-   #+begin_src
-   Protocol ID       Protocol
-   --------------------------
-   <TBA>             PSP
-   #+end_src
+#+begin_src
+Value     Notify Message Status Type
+-------------------------------------
+<TBA1>    PSP_CRYPTO_SUITE_MAP
+#+end_src
 
 
 * Normative References
 
 ** RFC2119
 ** RFC8174
-** RFC8126
 ** RFC7296
 ** RFC6023
 ** RFC9838
