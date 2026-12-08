@@ -244,10 +244,9 @@ This document requests IANA to make the following changes in the
 ** RFC9838
 ** PSP
 :PROPERTIES:
-:REF_TARGET: https://github.com/google/psp/blob/main/doc/PSP_Arch_Spec.pdf
-:REF_TITLE: PSP Architecture Specification
-:REF_ORG: Google
-:REF_DATE: 2022-11
+:REF_TARGET: https://www.opencompute.org/documents/ocp-psp-architecture-specification-final-v1-pdf/
+:REF_TITLE: PSP Architecture Specification v1.0
+:REF_ORG: Open Compute Project
 :END:
 
 * Informative References
