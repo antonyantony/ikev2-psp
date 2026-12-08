@@ -259,9 +259,7 @@ Protocol ID       Protocol
             <reference anchor="PSP" target="https://github.com/google/psp/blob/main/doc/PSP_Arch_Spec.pdf">
               <front>
                 <title>PSP Architecture Specification</title>
-                <author>
-                  <organization/>
-                </author>
+                <author><organization>Google</organization> </author>
                 <date year="2022" month="November"/>
               </front>
             </reference>
