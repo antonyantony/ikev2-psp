@@ -171,7 +171,8 @@ The following modifications are made.
   Identifier PSP (<TBA2 by IANA>), the SPI MUST match that in one of
   the Proposal substructures in the SA payload.
 
-- Each Key Bag MUST contain exactly one SA_KEY attribute, defined in
+- Each Key Bag MUST contain exactly one SA_KEY attribute (except as
+  described for rekeying below), defined in
   Section 4.5.2.1 of [[RFC9838]], in which the wrapped keying
   material (See Section 4.5.4 of [[RFC9838]]) for the PSP SA is
   provided. The Key ID and the KWK ID fields MUST be set to zero,
@@ -206,6 +207,23 @@ with ESP.
 The REKEY_SA notification can be present and plays the same role as
 with ESP SA - indicates the SA to be replaced with a newly created
 SA.
+
+Unlike ESP, rekeying of a PSP SA can be done for one direction only.
+The key of each PSP SA is held by the NIC of the receiver, and the
+lifetime of a key, and thus its rekey timer, depends on the NIC and
+can be different in each direction. A peer that needs a new key for
+the PSP SA it receives on includes the SA_KEY attribute with the new
+key in its KD payload. A peer that does not need to replace the key
+of its receiving direction does not include the SA_KEY attribute. In
+this case the other peer keeps using the old key and the old SA for
+sending to it. For example, if the responder does not include the
+SA_KEY attribute in its response, the initiator keeps using the old
+key for the packets it sends to the responder, while the responder
+starts using the new key received from the initiator.
+
+[NOTE AA: Only a PSP sender keeps track of sending key usage?
+Can that request rekey since rekey is uni directional, pushed
+by a receiver? receiever does not keep track, and there is no SN]
 
 
 ** PSP Crypto Suite Mapping
