@@ -146,6 +146,17 @@ The following modifications are made.
   (4 octets). Proposals with other Security Protocol Identifiers MUST
   NOT be present.
 
+- The SPI in the Proposal substructure is the 32-bit PSP SPI
+  (Section 5.1.2 of [[PSP]], PSP Header Version 0). Although it is
+  32 bits long, only the low-order 31 bits identify the SA: the
+  high-order bit selects which PSP master key is used for decryption
+  and is not part of the SA identifier. The low-order 31 bits MUST be
+  non-zero (zero is reserved). Since the keying material is
+  provided by the receiver in the KD payload (see below), the
+  high-order bit is not used for master key selection by IKEv2; the
+  sender of the SPI SHOULD set it to zero, and the receiver MUST
+  ignore it when matching the SPI to an SA.
+
 - These Proposal substructures MUST only contain one or more
   Transform substructures with Transform Type 1 (Encryption Algorithm,
   ENCR), using the same ENCR Transform IDs as ESP, and with the Key
