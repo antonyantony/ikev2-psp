@@ -1,0 +1,3371 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Diff: draft-smyslov-ipsecme-ikev2-psp-02-published.txt - draft-smyslov-ipsecme-ikev2-psp-01.txt</title>
+    <style>
+      body {font-family: monospace}
+      table {
+        border-spacing: 0;
+      }
+      td {
+        padding: 0;
+        white-space: pre;
+        vertical-align: top;
+        font-size: 0.86em;
+      }
+      th {
+        padding: 0;
+        text-align: center;
+      }
+      .left { background-color: #EEE; }
+      .right { background-color: #FFF; }
+      .lblock { background-color: #BFB; }
+      .rblock { background-color: #FF8; }
+      .delete { background-color: #ACF; }
+      .insert { background-color: #8FF; }
+      .change { background-color: gray; }
+      .header { background-color: orange; }
+      .w-delete {
+        color: #F00;
+        text-decoration: line-through;
+      }
+      .w-insert {
+        color: #008000;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <table>
+      <tbody>
+        <tr>
+          <td>&nbsp;</td>
+          <th class="header" scope="col">draft-smyslov-ipsecme-ikev2-psp-02-published.txt</th>
+          <td>&nbsp;</td>
+          <th class="header" scope="col">draft-smyslov-ipsecme-ikev2-psp-01.txt</th>
+        </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">Network Working Group                                         V. Smyslov
+</td>
+        <td>&nbsp;</td>
+        <td class="right">Network Working Group                                         V. Smyslov
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">Internet-Draft                                                ELVIS-PLUS
+</td>
+        <td>&nbsp;</td>
+        <td class="right">Internet-Draft                                                ELVIS-PLUS
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock">Intended status: Experimental                          <span class="delete">30 Sep</span>t<span class="delete">ember 2026</span>
+</td>
+        <td>&nbsp;</td>
+        <td class="rblock">Intended status: Experimental                          <span class="insert">        A. An</span>t<span class="insert">ony</span>
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">Expires: 3 April 2027
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">Expires: 12 June 2027                                            secunet
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">                                                         9 December 2026
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left"> Using the Internet Key Exchange Protocol Version 2 (IKEv2) for PSP Key
+</td>
+        <td>&nbsp;</td>
+        <td class="right"> Using the Internet Key Exchange Protocol Version 2 (IKEv2) for PSP Key
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">                               Management
+</td>
+        <td>&nbsp;</td>
+        <td class="right">                               Management
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock">                   draft-smyslov-ipsecme-ikev2-psp-0<span class="delete">2</span>
+</td>
+        <td>&nbsp;</td>
+        <td class="rblock">                   draft-smyslov-ipsecme-ikev2-psp-0<span class="insert">1</span>
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">Abstract
+</td>
+        <td>&nbsp;</td>
+        <td class="right">Abstract
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   This document specifies how the Internet Key Exchange Version 2
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   This document specifies how the Internet Key Exchange Version 2
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   (IKEv2) protocol can be used for supplying keys for the PSP Security
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   (IKEv2) protocol can be used for supplying keys for the PSP Security
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   Protocol (PSP).
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   Protocol (PSP).
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">Status of This Memo
+</td>
+        <td>&nbsp;</td>
+        <td class="right">Status of This Memo
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">&nbsp;</td>
+        <td>&nbsp;</td>
+        <td class="right">&nbsp;</td>
+      </tr>
+      <tr id="context-0">
+        <td></td>
+        <th class="change" scope="col">
+          <a href="#context-0">
+           <small>Skipping</small>
+          </a>
+        </th>
+        <td></td>
+        <th class="change" scope="col">
+          <a href="#context-0">
+           <small>Skipping</small>
+          </a>
+        </th>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   working documents as Internet-Drafts.  The list of current Internet-
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   working documents as Internet-Drafts.  The list of current Internet-
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   Drafts is at https://datatracker.ietf.org/drafts/current/.
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   Drafts is at https://datatracker.ietf.org/drafts/current/.
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   Internet-Drafts are draft documents valid for a maximum of six months
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   Internet-Drafts are draft documents valid for a maximum of six months
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   and may be updated, replaced, or obsoleted by other documents at any
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   and may be updated, replaced, or obsoleted by other documents at any
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   time.  It is inappropriate to use Internet-Drafts as reference
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   time.  It is inappropriate to use Internet-Drafts as reference
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   material or to cite them other than as &quot;work in progress.&quot;
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   material or to cite them other than as &quot;work in progress.&quot;
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock">   This Internet-Draft will expire on <span class="delete">3 April</span> 2027.
+</td>
+        <td>&nbsp;</td>
+        <td class="rblock">   This Internet-Draft will expire on <span class="insert">12 June</span> 2027.
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">Copyright Notice
+</td>
+        <td>&nbsp;</td>
+        <td class="right">Copyright Notice
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   Copyright (c) 2026 IETF Trust and the persons identified as the
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   Copyright (c) 2026 IETF Trust and the persons identified as the
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   document authors.  All rights reserved.
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   document authors.  All rights reserved.
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   This document is subject to BCP 78 and the IETF Trust&#x27;s Legal
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   This document is subject to BCP 78 and the IETF Trust&#x27;s Legal
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   Provisions Relating to IETF Documents (https://trustee.ietf.org/
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   Provisions Relating to IETF Documents (https://trustee.ietf.org/
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">&nbsp;</td>
+        <td>&nbsp;</td>
+        <td class="right">&nbsp;</td>
+      </tr>
+      <tr id="context-1">
+        <td></td>
+        <th class="change" scope="col">
+          <a href="#context-1">
+           <small>Skipping</small>
+          </a>
+        </th>
+        <td></td>
+        <th class="change" scope="col">
+          <a href="#context-1">
+           <small>Skipping</small>
+          </a>
+        </th>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   described in Section 4.e of the Trust Legal Provisions and are
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   described in Section 4.e of the Trust Legal Provisions and are
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   provided without warranty as described in the Revised BSD License.
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   provided without warranty as described in the Revised BSD License.
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">Table of Contents
+</td>
+        <td>&nbsp;</td>
+        <td class="right">Table of Contents
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   1.  Introduction  . . . . . . . . . . . . . . . . . . . . . . . .   2
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   1.  Introduction  . . . . . . . . . . . . . . . . . . . . . . . .   2
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   2.  Terminology and Notation  . . . . . . . . . . . . . . . . . .   2
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   2.  Terminology and Notation  . . . . . . . . . . . . . . . . . .   2
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   3.  PSP . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   3
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   3.  PSP . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   3
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   4.  PSP Key Management Using IKEv2  . . . . . . . . . . . . . . .   3
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   4.  PSP Key Management Using IKEv2  . . . . . . . . . . . . . . .   3
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock">     4.1.  The IKE_SA_INIT Exchange  . . . . . . . . . . . . . . . .   <span class="delete">3</span>
+</td>
+        <td>&nbsp;</td>
+        <td class="rblock">     4.1.  The IKE_SA_INIT Exchange  . . . . . . . . . . . . . . . .   <span class="insert">4</span>
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">     4.2.  The IKE_AUTH Exchange . . . . . . . . . . . . . . . . . .   4
+</td>
+        <td>&nbsp;</td>
+        <td class="right">     4.2.  The IKE_AUTH Exchange . . . . . . . . . . . . . . . . . .   4
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">     4.3.  The Modified CREATE_CHILD_SA Exchange . . . . . . . . . .   4
+</td>
+        <td>&nbsp;</td>
+        <td class="right">     4.3.  The Modified CREATE_CHILD_SA Exchange . . . . . . . . . .   4
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">     4.4.  PSP Crypto Suite Mapping  . . . . . . . . . . . . . . . .   6
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock">   5.  Security Considerations . . . . . . . . . . . . . . . . . . .   <span class="delete">5</span>
+</td>
+        <td>&nbsp;</td>
+        <td class="rblock">   5.  Security Considerations . . . . . . . . . . . . . . . . . . .   <span class="insert">8</span>
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock">   6.  IANA Considerations . . . . . . . . . . . . . . . . . . . . .   <span class="delete">5</span>
+</td>
+        <td>&nbsp;</td>
+        <td class="rblock">   6.  IANA Considerations . . . . . . . . . . . . . . . . . . . . .   <span class="insert">8</span>
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">   7.  References  . . . . . . . . . . . . . . . . . . . . . . . . .   6
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">  </span>   7.<span class="delete">1.</span>  Normative References  . . . . . . . . . . . . . . . . . . <span class="delete">  6</span>
+</td>
+        <td>&nbsp;</td>
+        <td class="rblock">   7.  Normative References  . . . . . . . . . . . . . . . . . . <span class="insert">. .   9</span>
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock">   <span class="delete">  7</span>.<span class="delete">2.</span>  Informative References  . . . . . . . . . . . . . . . . . <span class="delete">  7</span>
+</td>
+        <td>&nbsp;</td>
+        <td class="rblock">   <span class="insert">8</span>.  Informative References  . . . . . . . . . . . . . . . . . <span class="insert">. .   9</span>
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock">   Author&#x27;<span class="delete">s</span> Address  . . . . . . . . . . . . . . . . . . . . . . . <span class="delete">.   7</span>
+</td>
+        <td>&nbsp;</td>
+        <td class="rblock">   Author<span class="insert">s</span>&#x27; Address<span class="insert">es</span>  . . . . . . . . . . . . . . . . . . . . . . . <span class="insert"> 10</span>
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">1.  Introduction
+</td>
+        <td>&nbsp;</td>
+        <td class="right">1.  Introduction
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   Internet Key Exchange Version 2 (IKEv2) protocol [RFC7296] is used in
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   Internet Key Exchange Version 2 (IKEv2) protocol [RFC7296] is used in
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   IPsec architecture [RFC4301] for the purpose SA negotiation and key
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   IPsec architecture [RFC4301] for the purpose SA negotiation and key
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   management.  It provides authenticated key exchange and calculates
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   management.  It provides authenticated key exchange and calculates
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   session keys for the Encapsulating Security Payload (ESP) protocol
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   session keys for the Encapsulating Security Payload (ESP) protocol
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   [RFC4303].
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   [RFC4303].
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">&nbsp;</td>
+        <td>&nbsp;</td>
+        <td class="right">&nbsp;</td>
+      </tr>
+      <tr id="context-2">
+        <td></td>
+        <th class="change" scope="col">
+          <a href="#context-2">
+           <small>Skipping</small>
+          </a>
+        </th>
+        <td></td>
+        <th class="change" scope="col">
+          <a href="#context-2">
+           <small>Skipping</small>
+          </a>
+        </th>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">2.  Terminology and Notation
+</td>
+        <td>&nbsp;</td>
+        <td class="right">2.  Terminology and Notation
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   The key words &quot;MUST&quot;, &quot;MUST NOT&quot;, &quot;REQUIRED&quot;, &quot;SHALL&quot;, &quot;SHALL NOT&quot;,
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   The key words &quot;MUST&quot;, &quot;MUST NOT&quot;, &quot;REQUIRED&quot;, &quot;SHALL&quot;, &quot;SHALL NOT&quot;,
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   &quot;SHOULD&quot;, &quot;SHOULD NOT&quot;, &quot;RECOMMENDED&quot;, &quot;NOT RECOMMENDED&quot;, &quot;MAY&quot;, and
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   &quot;SHOULD&quot;, &quot;SHOULD NOT&quot;, &quot;RECOMMENDED&quot;, &quot;NOT RECOMMENDED&quot;, &quot;MAY&quot;, and
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   &quot;OPTIONAL&quot; in this document are to be interpreted as described in BCP
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   &quot;OPTIONAL&quot; in this document are to be interpreted as described in BCP
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   14 [RFC2119] [RFC8174] when, and only when, they appear in all
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   14 [RFC2119] [RFC8174] when, and only when, they appear in all
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   capitals, as shown here.
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   capitals, as shown here.
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   This document uses the following terms:
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   *  ENCR transform: a Transform Substructure of Transform Type 1
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">      (Encryption Algorithm, ENCR), defined in [RFC7296], consisting of
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">      an ENCR Transform ID and, where applicable, the Key Length
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">      attribute.  PSP uses the same ENCR Transform IDs as ESP.
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   *  PSP Crypto Suite ID: an identifier of a PSP cryptographic suite
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">      (cipher, mode and key size).  It is the 4-bit Version field of the
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">      PSP header, described in Section 5.1.2 (&quot;PSP Header Version 0&quot;) of
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">      [PSP], and is carried in every PSP packet.  The mapping between an
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">      ENCR transform and a PSP Crypto Suite ID is local to the
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">      implementation or the PSP NIC.
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">3.  PSP
+</td>
+        <td>&nbsp;</td>
+        <td class="right">3.  PSP
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   PSP [PSP] is a security protocol created by Google for encryption on
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   PSP [PSP] is a security protocol created by Google for encryption on
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   IP level.  PSP was designed to address the high-speed encryption
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   IP level.  PSP was designed to address the high-speed encryption
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   requirements of large-scale data centers.  To avoid storing per-SA
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   requirements of large-scale data centers.  To avoid storing per-SA
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   decryption keys on the receiver side, the decryption keys are derived
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   decryption keys on the receiver side, the decryption keys are derived
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   from the SPI (that is present in the packet) plus a global secret
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   from the SPI (that is present in the packet) plus a global secret
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   known only to the receiver side.
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   known only to the receiver side.
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">&nbsp;</td>
+        <td>&nbsp;</td>
+        <td class="right">&nbsp;</td>
+      </tr>
+      <tr id="context-3">
+        <td></td>
+        <th class="change" scope="col">
+          <a href="#context-3">
+           <small>Skipping</small>
+          </a>
+        </th>
+        <td></td>
+        <th class="change" scope="col">
+          <a href="#context-3">
+           <small>Skipping</small>
+          </a>
+        </th>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   cannot provide each other with arbitrary keys.
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   cannot provide each other with arbitrary keys.
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   On the other hand, IKEv2 extension for group key management [RFC9838]
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   On the other hand, IKEv2 extension for group key management [RFC9838]
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   does allow this functionality as it is needed for providing members
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   does allow this functionality as it is needed for providing members
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   of a group with identical keys.  This specification re-uses the
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   of a group with identical keys.  This specification re-uses the
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   ability to download arbitrary keys in IKEv2 from [RFC9838].  Note
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   ability to download arbitrary keys in IKEv2 from [RFC9838].  Note
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   that unlike [RFC9838] this specification is for unicast (peer-to-
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   that unlike [RFC9838] this specification is for unicast (peer-to-
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   peer) communication.
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   peer) communication.
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   Since both peers have to provide each other with keying material, it
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   Since both peers have to provide each other with keying material, it
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   is not possible to do that in the IKE_AUTH exchange (as in
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   is not possible to do that in the IKE_AUTH exchange (as in
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   [RFC7296]), since the initiator in this case would send its key
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   [RFC7296]), since the initiator in this case would send its key
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   (which is sensitive information) to the not-yet-authenticated
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   (which is sensitive information) to the not-yet-authenticated
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   responder.  For this reason, peers MUST create IKE SA childless as
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   responder.  For this reason, peers MUST create IKE SA childless as
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   specified in [RFC6023].  Once childless IKE SA is created, peers can
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   specified in [RFC6023].  Once childless IKE SA is created, peers can
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   use the modified CREATE_CHILD_SA exchange to create or rekey Child
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   use the modified CREATE_CHILD_SA exchange to create or rekey Child
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   SAs utilizing PSP.
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   SAs utilizing PSP.
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">&nbsp;</td>
+        <td>&nbsp;</td>
+        <td class="right">&nbsp;</td>
+      </tr>
+      <tr id="context-4">
+        <td></td>
+        <th class="change" scope="col">
+          <a href="#context-4">
+           <small>Skipping</small>
+          </a>
+        </th>
+        <td></td>
+        <th class="change" scope="col">
+          <a href="#context-4">
+           <small>Skipping</small>
+          </a>
+        </th>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   Peers wishing to use IKEv2 for providing keys for PSP MUST negotiate
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   Peers wishing to use IKEv2 for providing keys for PSP MUST negotiate
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   the Key Wrap Algorithm (KWA) transform (Section 4.4.2.1.2 of
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   the Key Wrap Algorithm (KWA) transform (Section 4.4.2.1.2 of
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   [RFC9838]) in the IKE_SA_INIT exchange.  If the initiator is not sure
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   [RFC9838]) in the IKE_SA_INIT exchange.  If the initiator is not sure
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   that the responder supports PSP and if using PSP is optional for the
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   that the responder supports PSP and if using PSP is optional for the
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   initiator, then the initiator MAY include two proposals into the
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   initiator, then the initiator MAY include two proposals into the
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   IKE_SA_INIT request - one with the Key Wrap Algorithm transform
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   IKE_SA_INIT request - one with the Key Wrap Algorithm transform
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   (aiming for responders supporting PSP) and the other without it.
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   (aiming for responders supporting PSP) and the other without it.
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   The responder supporting PSP key management, besides negotiation of
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   The responder supporting PSP key management, besides negotiation of
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   the KWA transform, MUST also include the CHILDLESS_IKEV2_SUPPORTED
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   the KWA transform, MUST also include the CHILDLESS_IKEV2_SUPPORTED
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   notification (Section 4 of [RFC6023]) in the IKE_SA_INIT response.
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   notification (Section 4 of [RFC6023]) in the IKE_SA_INIT response.
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   Even if the KWA transform is negotiated, it does not mean that this
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   Even if the KWA transform is negotiated, it does not mean that this
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   IKE SA is for creating PSP SAs only - such an SA MAY be used for
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   IKE SA is for creating PSP SAs only - such an SA MAY be used for
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   creating both ESP and PSP SAs.
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   creating both ESP and PSP SAs.
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">&nbsp;</td>
+        <td>&nbsp;</td>
+        <td class="right">&nbsp;</td>
+      </tr>
+      <tr id="context-5">
+        <td></td>
+        <th class="change" scope="col">
+          <a href="#context-5">
+           <small>Skipping</small>
+          </a>
+        </th>
+        <td></td>
+        <th class="change" scope="col">
+          <a href="#context-5">
+           <small>Skipping</small>
+          </a>
+        </th>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">4.3.  The Modified CREATE_CHILD_SA Exchange
+</td>
+        <td>&nbsp;</td>
+        <td class="right">4.3.  The Modified CREATE_CHILD_SA Exchange
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   Modified CREATE_CHILD_SA exchange is used for creating the PSP SA.
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   Modified CREATE_CHILD_SA exchange is used for creating the PSP SA.
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   The following modifications are made.
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   The following modifications are made.
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   *  The SA payload MUST contain one or more Proposal substructures
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   *  The SA payload MUST contain one or more Proposal substructures
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">      with the Protocol ID field set to a new Security Protocol
+</td>
+        <td>&nbsp;</td>
+        <td class="right">      with the Protocol ID field set to a new Security Protocol
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock">      Identifier PSP (&lt;TBA by IANA&gt;).  Note that SPI Size for PSP is<span class="delete"> the</span>
+</td>
+        <td>&nbsp;</td>
+        <td class="rblock">      Identifier PSP (&lt;TBA<span class="insert">2</span> by IANA&gt;).  Note that SPI Size for PSP is
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock">      same as for ESP (4 octets).  Proposals with other Security
+</td>
+        <td>&nbsp;</td>
+        <td class="rblock">     <span class="insert"> the</span> same as for ESP (4 octets).  Proposals with other Security
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">      Protocol Identifiers MUST NOT be present.
+</td>
+        <td>&nbsp;</td>
+        <td class="right">      Protocol Identifiers MUST NOT be present.
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   *  The SPI in the Proposal substructure is the 32-bit PSP SPI
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">      (Section 5.1.2 of [PSP], PSP Header Version 0).  Although it is 32
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">      bits long, only the low-order 31 bits identify the SA: the high-
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">      order bit selects which PSP master key is used for decryption and
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">      is not part of the SA identifier.  The low-order 31 bits MUST be
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">      non-zero (zero is reserved).  Since the keying material is
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">      provided by the receiver in the KD payload (see below), the high-
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">      order bit is not used for master key selection by IKEv2; the
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">      sender of the SPI SHOULD set it to zero, and the receiver MUST
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">      ignore it when matching the SPI to an SA.
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   *  These Proposal substructures MUST only contain one or more
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   *  These Proposal substructures MUST only contain one or more
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">      Transform substructures with new Transform Type &quot;PSP Parameters
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">      Transform substructures with Transform Type 1 (Encryption
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">      (PSP)&quot; (&lt;TBA by IANA&gt;).  See Section 6, Paragraph 2, Item 1 for
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">      Algorithm, ENCR), using the same ENCR Transform IDs as ESP, and
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">      Possible Transform IDs for this Transform Type.  Transform
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">      with the Key Length attribute where applicable.  Transform
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock">      substructures with other Transform Types MUST NOT be present.
+</td>
+        <td>&nbsp;</td>
+        <td class="rblock">      substructures with other Transform Types MUST NOT be present.<span class="insert">  See</span>
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">      Section 4.4 for how an ENCR transform is tied to a PSP
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">      cryptographic suite.
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   *  Both the request and the response MUST contain exactly one
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">      PSP_CRYPTO_SUITE_MAP notification, described in Section 4.4.
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   *  The CREATE_CHILD_SA messages MUST NOT contain the Key Exchange
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   *  The CREATE_CHILD_SA messages MUST NOT contain the Key Exchange
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">      (KE) and the Nonce (Ni and Nr) payloads.  Instead, both request
+</td>
+        <td>&nbsp;</td>
+        <td class="right">      (KE) and the Nonce (Ni and Nr) payloads.  Instead, both request
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">      and response MUST contain exactly one Key Download (KD) payload,
+</td>
+        <td>&nbsp;</td>
+        <td class="right">      and response MUST contain exactly one Key Download (KD) payload,
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">      defined in Section 4.5 of [RFC9838].  The sender of a KD payload
+</td>
+        <td>&nbsp;</td>
+        <td class="right">      defined in Section 4.5 of [RFC9838].  The sender of a KD payload
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">      provides a keying material for the PSP SA that it will use as a
+</td>
+        <td>&nbsp;</td>
+        <td class="right">      provides a keying material for the PSP SA that it will use as a
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">      receiver to its peer.
+</td>
+        <td>&nbsp;</td>
+        <td class="right">      receiver to its peer.
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   *  The KD payloads MUST contain exactly one or more Group Key Bag
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   *  The KD payloads MUST contain exactly one or more Group Key Bag
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">      substructure, defined in Section 4.5.2 of [RFC9838].  The Protocol
+</td>
+        <td>&nbsp;</td>
+        <td class="right">      substructure, defined in Section 4.5.2 of [RFC9838].  The Protocol
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">      field of this substructures MUST be set to Security Protocol
+</td>
+        <td>&nbsp;</td>
+        <td class="right">      field of this substructures MUST be set to Security Protocol
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock">      Identifier PSP (&lt;TBA by IANA&gt;), the SPI MUST match that in one of
+</td>
+        <td>&nbsp;</td>
+        <td class="rblock">      Identifier PSP (&lt;TBA<span class="insert">2</span> by IANA&gt;), the SPI MUST match that in one of
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">      the Proposal substructures in the SA payload.
+</td>
+        <td>&nbsp;</td>
+        <td class="right">      the Proposal substructures in the SA payload.
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock">   *  Each Key Bag MUST contain exactly one SA_KEY attribute<span class="delete">, d</span>e<span class="delete">fin</span>e<span class="delete">d in</span>
+</td>
+        <td>&nbsp;</td>
+        <td class="rblock">   *  Each Key Bag MUST contain exactly one SA_KEY attribute<span class="insert"> (</span>e<span class="insert">xc</span>e<span class="insert">pt as</span>
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">      Section 4.5.2.1 of [RFC9838], in which the wrapped keying material
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">      described for rekeying below), defined in Section 4.5.2.1 of
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">      (See Section 4.5.4 of [RFC9838]) for the PSP SA is provided.  The
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">      [RFC9838], in which the wrapped keying material (See Section 4.5.4
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">      Key ID and the KWK ID fields MUST be set to zero, meaning that
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">      of [RFC9838]) for the PSP SA is provided.  The Key ID and the KWK
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">      ID fields MUST be set to zero, meaning that this attribute
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock">     <span class="delete"> this attribute</span> contains the keying material for an SA and this
+</td>
+        <td>&nbsp;</td>
+        <td class="rblock">      contains the keying material for an SA and this<span class="insert"> keying material is</span>
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">      keying material is protected with the default Key Wrap Key SK_w
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">      protected with the default Key Wrap Key SK_w that is calculated as
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">      that is calculated as
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock">      SK_w = prf+(SK_d, &quot;Key Wrap for PSP&quot;)
+</td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">  </span>      SK_w = prf+(SK_d, &quot;Key Wrap for PSP&quot;)
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   *  The size of the provided keying material MUST be sufficient to get
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   *  The size of the provided keying material MUST be sufficient to get
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock">      keys for any of the proposed <span class="delete">PSP pa</span>ram<span class="delete">eter</span>s.
+</td>
+        <td>&nbsp;</td>
+        <td class="rblock">      keys for any of the proposed <span class="insert">ENCR t</span>ra<span class="insert">nsfor</span>ms.
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   The modified CREATE_CHILD_SA exchange is shown below.
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   The modified CREATE_CHILD_SA exchange is shown below.
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   Initiator                         Responder
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   Initiator                         Responder
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   ------------------------------------------------------------------
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   ------------------------------------------------------------------
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   HDR, SK {[N(REKEY_SA),]
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   HDR, SK {[N(REKEY_SA),]
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">        SA, KD, TSi, TSr}   ---&gt;
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">        SA, KD, N(PSP_CRYPTO_SUITE_MAP), TSi, TSr}   ---&gt;
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock">                             &lt;---    HDR, SK {SA, KD,<span class="delete"> TSi, TSr}</span>
+</td>
+        <td>&nbsp;</td>
+        <td class="rblock">                             &lt;---    HDR, SK {SA, KD,
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">                                     N(PSP_CRYPTO_SUITE_MAP), TSi, TSr}
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">                 Figure 1: CREATE_CHILD_SA Exchange for PSP
+</td>
+        <td>&nbsp;</td>
+        <td class="right">                 Figure 1: CREATE_CHILD_SA Exchange for PSP
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   The USE_TRANSPORT_MODE notification can be used in case of PSP to
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   The USE_TRANSPORT_MODE notification can be used in case of PSP to
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   indicate that the PSP SA is to be created using transport mode, as
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   indicate that the PSP SA is to be created using transport mode, as
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   with ESP.
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   with ESP.
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   The REKEY_SA notification can be present and plays the same role as
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   The REKEY_SA notification can be present and plays the same role as
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   with ESP SA - indicates the SA to be replaced with a newly created
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   with ESP SA - indicates the SA to be replaced with a newly created
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   SA.
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   SA.
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   Unlike ESP, rekeying of a PSP SA can be done for one direction only.
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   The key of each PSP SA is held by the NIC of the receiver, and the
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   lifetime of a key, and thus its rekey timer, depends on the NIC and
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   can be different in each direction.  A peer that needs a new key for
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   the PSP SA it receives on includes the SA_KEY attribute with the new
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   key in its KD payload.  A peer that does not need to replace the key
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   of its receiving direction does not include the SA_KEY attribute.  In
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   this case the other peer keeps using the old key and the old SA for
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   sending to it.  For example, if the responder does not include the
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   SA_KEY attribute in its response, the initiator keeps using the old
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   key for the packets it sends to the responder, while the responder
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   starts using the new key received from the initiator.
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   [NOTE AA: Only a PSP sender keeps track of sending key usage?  Can
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   that request rekey since rekey is uni directional, pushed by a
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   receiver? receiever does not keep track, and there is no SN]
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">4.4.  PSP Crypto Suite Mapping
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   A PSP SA is unidirectional.  The receiver of the SA determines which
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   cryptographic suite was used for a packet only from the packet
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   itself, namely from the Version field of the PSP header, which is the
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   PSP Crypto Suite ID, a 4-bit value defined in [PSP].  IKEv2
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   negotiates the algorithm, mode and key size as an ENCR transform (an
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   ENCR Transform ID and, where applicable, a Key Length attribute), but
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   which PSP Crypto Suite ID corresponds to that transform is specific
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   to the implementation and the NIC.  Therefore, for the negotiated
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   ENCR transform, the receiver of the SA tells the sender which PSP
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   Crypto Suite ID it MUST put in the header of every packet it sends on
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   that SA.  Since the ENCR transform already identifies the algorithm,
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   mode and key size, only the short PSP Crypto Suite ID needs to be on
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   the wire.
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   The PSP Crypto Suite Mapping is the association of each ENCR
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   transform that an implementation supports with a PSP Crypto Suite ID.
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   An implementation obtains its mapping either by querying the PSP NIC
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   for the suites it supports, or by being programmed with it (for
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   example by an operator or a controller).  Only ENCR transforms that
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   the NIC can actually perform are offered.  The mapping is needed
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   because the PSP header carries only a 4-bit number, which identifies
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   the suite on the wire but does not tell which IKEv2 ENCR transform it
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   stands for.
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   The mapping is carried in the PSP_CRYPTO_SUITE_MAP notification (Type
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   &lt;TBA1 by IANA&gt;), which has the Protocol ID and the SPI Size fields
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   set to zero and no SPI.  The Notification Data is a sequence of
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   4-octet entries, each pairing an ENCR Transform ID with a PSP Crypto
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   Suite ID:
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">                        1                   2                   3
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">    0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   +-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   | Next Payload  |C|  RESERVED   |         Payload Length        |
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   +-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   |  Protocol ID  |   SPI Size    |      Notify Message Type      |
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   +-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   |      ENCR Transform ID 1      |      PSP Crypto Suite ID 1    |
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   +-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   |      ENCR Transform ID 2      |      PSP Crypto Suite ID 2    |
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   +-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   ~                              ...                              ~
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   +-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   The PSP Crypto Suite ID (the PSP Version value) is in the low-order 4
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   bits of its 2-octet field.  The remaining bits MUST be set to zero
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   and MUST be ignored on receipt.
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   The initiator MUST include one entry for every ENCR transform in the
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   SA payload of its request, in the order in which these transforms
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   appear in the SA payload (proposals in order, and transforms in order
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   within each proposal).  The ENCR Transform ID of each entry MUST be
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   same as the PSP Transform ID of the corresponding ENCR transform.
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   Since the same ENCR Transform ID can appear with different Key Length
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   attributes, the entries are matched with the ENCR transforms by their
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   position, and the ENCR Transform ID serves as a consistency check.
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   The responder MUST also include its own mapping in the response: the
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   notification contains exactly one entry, for the ENCR transform it
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   selected, with the PSP Crypto Suite ID that the responder, as the
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   receiver of its PSP SA, expects.
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   Each peer MUST use the PSP Crypto Suite ID received from the other
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   peer for the selected ENCR transform in the Version field of every
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   PSP packet it sends on the PSP SA that the other peer receives.  That
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   is, the initiator uses the PSP Crypto Suite ID from the responder&#x27;s
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   entry, and the responder uses the one from the initiator&#x27;s entry for
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   the selected transform.  The mapping applies for the lifetime of the
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   PSP SA.
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   If the number of entries in the request differs from the number of
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   ENCR transforms, or an ENCR Transform ID in an entry differs from
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   that of the corresponding transform, the responder MUST reject the
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   request with an INVALID_SYNTAX notification.  If the notification is
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   missing from the request or the response, the exchange MUST be
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   treated as failed.  A PSP Crypto Suite ID that the receiver of the
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   notification does not support or does not recognize makes the
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   corresponding ENCR transform unusable.
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   Editor&#x27;s note: the PSP Crypto Suite ID could alternatively be carried
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   as a new Transform Attribute of the ENCR transform.  This was not
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   chosen because the responder&#x27;s selected proposal has to match the
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   initiator&#x27;s offer including attributes, which prevents the responder
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   from returning its own, possibly different, ID.
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">5.  Security Considerations
+</td>
+        <td>&nbsp;</td>
+        <td class="right">5.  Security Considerations
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   To be added.
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   To be added.
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">6.  IANA Considerations
+</td>
+        <td>&nbsp;</td>
+        <td class="right">6.  IANA Considerations
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   This document requests IANA to make the following changes in the
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   This document requests IANA to make the following changes in the
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   &quot;Internet Key Exchange Version 2 (IKEv2) Parameters&quot; registry group
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   &quot;Internet Key Exchange Version 2 (IKEv2) Parameters&quot; registry group
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   [IKEV2-IANA].
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   [IKEV2-IANA].
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">   1.  Create new registry &quot;Transform Type &lt;TBA&gt; - PSP Parameters
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   Add a new Security Protocol Identifier in the &quot;IKEv2 Security
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">       Transform IDs&quot;.  The registration policy for this registry is
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   Protocol Identifiers&quot; registry.
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">       Expert Review Policy [RFC8126].  The initial values of the new
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   Protocol ID       Protocol
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">       registry are:
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">      Value                   PSP Parameters
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock">   <span class="delete">   ----------------</span>--------------------------
+</td>
+        <td>&nbsp;</td>
+        <td class="rblock">   --------------------------
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">      0                       Reserved
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   &lt;TBA2&gt;            PSP
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">      1                       PSP Header Version 0, AES-GCM-128
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">      2                       PSP Header Version 0, AES-GCM-256
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">      3                       PSP Header Version 0, AES-GMAC-128
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">      4                       PSP Header Version 0, AES-GMAC-256
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">      Unassigned             5-1023
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">      Private Use         1024-65535
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">   2.  Add new Transform Type &quot;PSP Parameters (PSP)&quot; in the &quot;Transform
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   Add a new Notify Message Status Type in the &quot;IKEv2 Notify Message
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock">   <span class="delete">   </span> Typ<span class="delete">e Valu</span>es&quot; registry.
+</td>
+        <td>&nbsp;</td>
+        <td class="rblock">   <span class="insert">Status</span> Types&quot; registry.
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">      Type    Description                         Used In
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   Value     Notify Message Status Type
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock">   <span class="delete">   --------------</span>-------------------------------------
+</td>
+        <td>&nbsp;</td>
+        <td class="rblock">   -------------------------------------
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">      &lt;TBA&gt;   PSP Parameters (PSP)                (PSP)
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   &lt;TBA1&gt;    PSP_CRYPTO_SUITE_MAP
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">   3.  Add new Security Protocol Identifier in the &quot;IKEv2 Security
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">7.  Normative References
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">       Protocol Identifiers&quot; registry.
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">      Protocol ID       Protocol
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   [PSP]      Open Compute Project, &quot;PSP Architecture Specification
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">      --------------------------
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">              v1.0&quot;, &lt;https://www.opencompute.org/documents/ocp-psp-
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">      &lt;TBA&gt;             PSP
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">              architecture-specification-final-v1-pdf/&gt;.
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">7.  References
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">7.1.  Normative References
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   [RFC2119]  Bradner, S., &quot;Key words for use in RFCs to Indicate
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   [RFC2119]  Bradner, S., &quot;Key words for use in RFCs to Indicate
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">              Requirement Levels&quot;, BCP 14, RFC 2119,
+</td>
+        <td>&nbsp;</td>
+        <td class="right">              Requirement Levels&quot;, BCP 14, RFC 2119,
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">              DOI 10.17487/RFC2119, March 1997,
+</td>
+        <td>&nbsp;</td>
+        <td class="right">              DOI 10.17487/RFC2119, March 1997,
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">              &lt;https://www.rfc-editor.org/info/rfc2119&gt;.
+</td>
+        <td>&nbsp;</td>
+        <td class="right">              &lt;https://www.rfc-editor.org/info/rfc2119&gt;.
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">   [RFC8174]  Leiba, B., &quot;Ambiguity of Uppercase vs Lowercase in RFC
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">              2119 Key Words&quot;, BCP 14, RFC 8174, DOI 10.17487/RFC8174,
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">              May 2017, &lt;https://www.rfc-editor.org/info/rfc8174&gt;.
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">   [RFC8126]  Cotton, M., Leiba, B., and T. Narten, &quot;Guidelines for
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">              Writing an IANA Considerations Section in RFCs&quot;, BCP 26,
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">              RFC 8126, DOI 10.17487/RFC8126, June 2017,
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">              &lt;https://www.rfc-editor.org/info/rfc8126&gt;.
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">   [RFC7296]  Kaufman, C., Hoffman, P., Nir, Y., Eronen, P., and T.
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">              Kivinen, &quot;Internet Key Exchange Protocol Version 2
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">              (IKEv2)&quot;, STD 79, RFC 7296, DOI 10.17487/RFC7296, October
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">              2014, &lt;https://www.rfc-editor.org/info/rfc7296&gt;.
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   [RFC6023]  Nir, Y., Tschofenig, H., Deng, H., and R. Singh, &quot;A
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   [RFC6023]  Nir, Y., Tschofenig, H., Deng, H., and R. Singh, &quot;A
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">              Childless Initiation of the Internet Key Exchange Version
+</td>
+        <td>&nbsp;</td>
+        <td class="right">              Childless Initiation of the Internet Key Exchange Version
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">              2 (IKEv2) Security Association (SA)&quot;, RFC 6023,
+</td>
+        <td>&nbsp;</td>
+        <td class="right">              2 (IKEv2) Security Association (SA)&quot;, RFC 6023,
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">              DOI 10.17487/RFC6023, October 2010,
+</td>
+        <td>&nbsp;</td>
+        <td class="right">              DOI 10.17487/RFC6023, October 2010,
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">              &lt;https://www.rfc-editor.org/info/rfc6023&gt;.
+</td>
+        <td>&nbsp;</td>
+        <td class="right">              &lt;https://www.rfc-editor.org/info/rfc6023&gt;.
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   [RFC7296]  Kaufman, C., Hoffman, P., Nir, Y., Eronen, P., and T.
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">              Kivinen, &quot;Internet Key Exchange Protocol Version 2
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">              (IKEv2)&quot;, STD 79, RFC 7296, DOI 10.17487/RFC7296, October
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">              2014, &lt;https://www.rfc-editor.org/info/rfc7296&gt;.
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   [RFC8174]  Leiba, B., &quot;Ambiguity of Uppercase vs Lowercase in RFC
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">              2119 Key Words&quot;, BCP 14, RFC 8174, DOI 10.17487/RFC8174,
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">              May 2017, &lt;https://www.rfc-editor.org/info/rfc8174&gt;.
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   [RFC9838]  Smyslov, V. and B. Weis, &quot;Group Key Management Using the
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   [RFC9838]  Smyslov, V. and B. Weis, &quot;Group Key Management Using the
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">              Internet Key Exchange Protocol Version 2 (IKEv2)&quot;,
+</td>
+        <td>&nbsp;</td>
+        <td class="right">              Internet Key Exchange Protocol Version 2 (IKEv2)&quot;,
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">              RFC 9838, DOI 10.17487/RFC9838, November 2025,
+</td>
+        <td>&nbsp;</td>
+        <td class="right">              RFC 9838, DOI 10.17487/RFC9838, November 2025,
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">              &lt;https://www.rfc-editor.org/info/rfc9838&gt;.
+</td>
+        <td>&nbsp;</td>
+        <td class="right">              &lt;https://www.rfc-editor.org/info/rfc9838&gt;.
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">   [PSP]      &quot;PSP Architecture Specification&quot;, November 2022,
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">              &lt;https://github.com/google/psp/blob/main/doc/
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">              PSP_Arch_Spec.pdf&gt;.
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">7</span>.<span class="delete">2.</span>  Informative References
+</td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">8</span>.  Informative References
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">   [RFC4301]  Kent, S. and K. Seo, &quot;Security Architecture for the
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">              Internet Protocol&quot;, RFC 4301, DOI 10.17487/RFC4301,
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">              December 2005, &lt;https://www.rfc-editor.org/info/rfc4301&gt;.
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">   [RFC4303]  Kent, S., &quot;IP Encapsulating Security Payload (ESP)&quot;,
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">              RFC 4303, DOI 10.17487/RFC4303, December 2005,
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">              &lt;https://www.rfc-editor.org/info/rfc4303&gt;.
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   [IKEV2-IANA]
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   [IKEV2-IANA]
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">              IANA, &quot;Internet Key Exchange Version 2 (IKEv2)
+</td>
+        <td>&nbsp;</td>
+        <td class="right">              IANA, &quot;Internet Key Exchange Version 2 (IKEv2)
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">              Parameters&quot;, &lt;http://www.iana.org/assignments/ikev2-
+</td>
+        <td>&nbsp;</td>
+        <td class="right">              Parameters&quot;, &lt;http://www.iana.org/assignments/ikev2-
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">              parameters/ikev2-parameters.xhtml&gt;.
+</td>
+        <td>&nbsp;</td>
+        <td class="right">              parameters/ikev2-parameters.xhtml&gt;.
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   [RFC4301]  Kent, S. and K. Seo, &quot;Security Architecture for the
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">              Internet Protocol&quot;, RFC 4301, DOI 10.17487/RFC4301,
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">              December 2005, &lt;https://www.rfc-editor.org/info/rfc4301&gt;.
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   [RFC4303]  Kent, S., &quot;IP Encapsulating Security Payload (ESP)&quot;,
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">              RFC 4303, DOI 10.17487/RFC4303, December 2005,
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">              &lt;https://www.rfc-editor.org/info/rfc4303&gt;.
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock">Author&#x27;<span class="delete">s</span> Address
+</td>
+        <td>&nbsp;</td>
+        <td class="rblock">Author<span class="insert">s</span>&#x27; Address<span class="insert">es</span>
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">
+</td>
+        <td>&nbsp;</td>
+        <td class="right">
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   Valery Smyslov
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   Valery Smyslov
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   ELVIS-PLUS
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   ELVIS-PLUS
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"><span class="delete">   Russian Federation
+</span></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="left">   Email: svan@elvis.ru
+</td>
+        <td>&nbsp;</td>
+        <td class="right">   Email: svan@elvis.ru
+</td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   Antony Antony
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   secunet Security Networks AG
+</span></td>
+      </tr>
+      <tr>
+        <td>&nbsp;</td>
+        <td class="lblock"></td>
+        <td>&nbsp;</td>
+        <td class="rblock"><span class="insert">   Email: antony.antony@secunet.com
+</span></td>
+      </tr>
+      </tbody>
+    </table></body>
+</html>
