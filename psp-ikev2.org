@@ -6,7 +6,7 @@
 #+RFC_CATEGORY: exp
 #+RFC_IPR: trust200902
 #+RFC_NAME: draft-smyslov-ipsecme-ikev2-psp
-#+RFC_VERSION: 01
+#+RFC_VERSION: 02
 
 #+TITLE: Using the Internet Key Exchange Protocol Version 2 (IKEv2) for PSP Key Management
 #+RFC_SHORT_TITLE: IKEv2 for PSP Key Management
